@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build artifacts
+dist/
+*.js.map
+
+# Circuit artifacts
+benchmark/temp_*/
+circuits/*.r1cs
+circuits/*.sym
+circuits/*.wasm
+circuits/*_js/
+circuits/*.zkey
+circuits/*.ptau
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

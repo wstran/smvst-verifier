@@ -1,0 +1,26 @@
+{
+  "name": "smvst-verifier",
+  "version": "1.0.0",
+  "description": "Sparse Merkle Vector-Sum Tree Verifier - ZK circuit for inclusion + conditional sum verification",
+  "main": "index.js",
+  "scripts": {
+    "prepare-proof": "tsx scripts/prepare-proof.ts",
+    "benchmark": "tsx scripts/benchmark-smvst.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.5",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "zk",
+    "circom",
+    "merkle-tree",
+    "zero-knowledge",
+    "groth16"
+  ],
+  "license": "MIT"
+}
